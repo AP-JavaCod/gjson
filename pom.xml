@@ -1,0 +1,77 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" 
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>ru.object-cat.jsonstruct</groupId>
+    <artifactId>jsonstruct</artifactId>
+    <version>1.1.0</version>
+  </parent>
+  <artifactId>gjson</artifactId>
+  
+  <name>gjson</name>
+  <description>Grovy json</description>
+  <url>https://github.com/AP-JavaCod/gjson.git</url>
+  
+  <developers>
+  	<developer>
+  		<name>AP-JavaCod</name>
+  		<email>megafoh3g@gmail.com</email>
+  		<organization>AP-JavaCod</organization>
+  		<organizationUrl>https://github.com/AP-JavaCod</organizationUrl>
+  	</developer>
+  </developers>
+  
+  <scm>
+  	<connection>scm:git:https://github.com/AP-JavaCod/gjson.git</connection>
+  	<developerConnection>scm:git:ssh://git@github.com/Ap-JavaCod/gjson.git</developerConnection>
+  	<url>https://github.com/AP-JavaCod/gjson.git</url>
+  </scm>
+  
+  <licenses>
+  	<license>
+  		<name>Apache License, version 2.0</name>
+  		<url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+  		<distribution>repo</distribution>
+  	</license>
+  </licenses>
+  
+  <build>
+  	<plugins>
+  		<plugin>
+  			<groupId>org.codehaus.gmavenplus</groupId>
+  			<artifactId>gmavenplus-plugin</artifactId>
+  			<version>5.1.0</version>
+  			<executions>
+  				<execution>
+  					<goals>
+  						<goal>addSources</goal>
+  						<goal>addTestSources</goal>
+  						<goal>generateStubs</goal>
+  						<goal>compile</goal>
+  						<goal>generateTestStubs</goal>
+  						<goal>compileTests</goal>
+  						<goal>removeStubs</goal>
+  						<goal>removeTestStubs</goal>
+  					</goals>
+  				</execution>
+  			</executions>
+  		</plugin>
+  	</plugins>
+  </build>
+  
+  <dependencies>
+  	<dependency>
+  		<groupId>ru.object-cat.jsonstruct</groupId>
+  		<artifactId>json-base</artifactId>
+  		<version>1.1.0</version>
+  	</dependency>
+  	<dependency>
+  		<groupId>org.apache.groovy</groupId>
+  		<artifactId>groovy</artifactId>
+  		<version>6.0.1</version>
+  	</dependency>
+  </dependencies>
+  
+</project>
