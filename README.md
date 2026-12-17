@@ -1,6 +1,9 @@
 Groovy JSON
 
-implemented in java 17
+|  | Compilation<br>version |
+| :--- | :--- |
+| Java | 17 |
+| Groovy  | 5.0.0 |
 
 # Examples
 
@@ -123,4 +126,10 @@ maven:
 	<artifactId>gjson</artifactId>
 	<version>1.1.0</version>
 </dependency>
+```
+
+module java:
+
+```
+requires ru.objectcat.jsonstruct.gjson
 ```

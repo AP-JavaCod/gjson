@@ -5,14 +5,14 @@ import ru.objectcat.jsonstruct.gjson.JSONBuilder
 
 class JSONValueBuilder extends JSONObject.JSONBuilder {
 	
-	private def value;
+	private def value
 	
 	public JSONValueBuilder(value) {
 		this.value = value;
 	}
 	
 	public methodMissing(String name, args) {
-		put name, type(value.invokeMethod(name, args))
+		put name, type(value."$name"())
 	}
 	
 	public propertyMissing(String name) {

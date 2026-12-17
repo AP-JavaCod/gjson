@@ -1,6 +1,8 @@
 module ru.objectcat.jsonstruct.gjson{
 	
-	requires transitive org.apache.groovy;
+	requires java.desktop;
+	
+	requires org.apache.groovy;
 	
 	requires transitive ru.objectcat.jsonstruct.base;
 	

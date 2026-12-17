@@ -45,6 +45,7 @@
   			<version>5.1.0</version>
   			<executions>
   				<execution>
+  					<id>compile-groovy</id>
   					<goals>
   						<goal>addSources</goal>
   						<goal>addTestSources</goal>
@@ -52,8 +53,14 @@
   						<goal>compile</goal>
   						<goal>generateTestStubs</goal>
   						<goal>compileTests</goal>
-  						<goal>removeStubs</goal>
   						<goal>removeTestStubs</goal>
+  					</goals>
+  				</execution>
+  				<execution>
+  					<id>remuve-main-stabs</id>
+  					<phase>verify</phase>
+  					<goals>
+  						<goal>removeStubs</goal>
   					</goals>
   				</execution>
   			</executions>
@@ -70,7 +77,8 @@
   	<dependency>
   		<groupId>org.apache.groovy</groupId>
   		<artifactId>groovy</artifactId>
-  		<version>6.0.1</version>
+  		<version>5.0.0</version>
+  		<scope>provided</scope>
   	</dependency>
   </dependencies>
   

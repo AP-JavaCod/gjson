@@ -52,9 +52,12 @@ class JSONBuilder {
 	}
 	
 	private Object type(value) {
-		if(value instanceof List || value instanceof Map || value instanceof Closure) {
-			def json = this.call value
-			return json
+		if(value instanceof List) {
+			return call(value)
+		}else if(value instanceof Map) {
+			return call(value)
+		}else if(value instanceof Closure) {
+			return call(value)
 		}
 		return value
 	}
