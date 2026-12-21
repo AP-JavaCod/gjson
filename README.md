@@ -124,7 +124,7 @@ maven:
 <dependency>
 	<groupId>ru.object-cat.jsonstruct</groupId>
 	<artifactId>gjson</artifactId>
-	<version>1.1.0</version>
+	<version>1.2.0</version>
 </dependency>
 ```
 
